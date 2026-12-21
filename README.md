@@ -13,17 +13,22 @@ beta APKs, their checksums, and the signed update manifest.
 
 ## Status
 
-**Beta 0.1.0-beta.5 is published** under
-[Releases](https://github.com/Zhu-tech1011/Lumiq-releases/releases/tag/v0.1.0-beta.5),
+**Beta 0.1.0-beta.7 is published** under
+[Releases](https://github.com/Zhu-tech1011/Lumiq-releases/releases/tag/v0.1.0-beta.7),
 and the signed `update-manifest.json` on `main` points at it
-(manifest expires 2027-03-21). Beta.5 removes the install-packages
-permission (no Play Protect harmful-app warning) and speeds up
-fingerprint unlock.
+(manifest expires 2027-03-21). Beta.7 brings the professional UI/UX
+redesign and an auto-lock grace period (default 5 minutes, adjustable
+in Settings → Security). Like beta.5, it carries no install-packages
+permission, so no Play Protect harmful-app warning is expected.
 
-Honest limit: in-app update is **not yet proven on a physical
-phone**. The first proof is a beta.4 install checking for update,
-downloading beta.5, verifying it, and installing it in place; until
-that passes on a real device, treat in-app update as unproven.
+Proven so far: on 21 Dec 2026 a beta.4 install checked for update,
+downloaded beta.5, verified its SHA-256 and signing certificate
+in-app, and installed it in place on a physical phone with both
+accounts intact and the balance light-verified. Honest limit: the
+beta.5 → beta.7 update (verified APK saved to Downloads, then tapped
+to install over the existing app) is **not yet proven on a physical
+phone**; until that passes on a real device, treat that flow as
+unproven.
 
 ## How updates are verified
 
