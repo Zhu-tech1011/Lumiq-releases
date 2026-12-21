@@ -13,10 +13,17 @@ beta APKs, their checksums, and the signed update manifest.
 
 ## Status
 
-No release is published here yet. The first beta published in this
-repository will appear under
-[Releases](https://github.com/Zhu-tech1011/lumiq-releases/releases)
-once it is ready and verified. Until then, in-app update is **not live**.
+**Beta 0.1.0-beta.5 is published** under
+[Releases](https://github.com/Zhu-tech1011/Lumiq-releases/releases/tag/v0.1.0-beta.5),
+and the signed `update-manifest.json` on `main` points at it
+(manifest expires 2027-03-21). Beta.5 removes the install-packages
+permission (no Play Protect harmful-app warning) and speeds up
+fingerprint unlock.
+
+Honest limit: in-app update is **not yet proven on a physical
+phone**. The first proof is a beta.4 install checking for update,
+downloading beta.5, verifying it, and installing it in place; until
+that passes on a real device, treat in-app update as unproven.
 
 ## How updates are verified
 

@@ -1,0 +1,14 @@
+{
+  "manifest": {
+    "changelog": "Beta 5: no install-packages permission (no Play Protect harmful-app warning), faster fingerprint unlock. Beta testnet only; tLMQ has no value.",
+    "channel": "beta",
+    "expiresAt": "2027-03-21T12:16:58Z",
+    "publishedAt": "2026-12-21T12:16:58Z",
+    "sha256": "e0f172dfa5f51764caeb6256ca9d8a0f1b6aad712de5b085d08f4566adcc8246",
+    "signerCertSha256": "630598705cc25f85547ffe7a0a35780d605bff60e7357644d2d9f584fee6ce76",
+    "url": "https://github.com/Zhu-tech1011/Lumiq-releases/releases/download/v0.1.0-beta.5/lumiq-wallet-beta.apk",
+    "versionCode": 1005,
+    "versionName": "0.1.0-beta.5"
+  },
+  "signature": "3VadRNjVJekUixilKOcNmv2pHMDugDI8jUKZDk3jUWaEQCBfkKI6tF+f7m1tKsej2wFl2G7ulLf1kKqiTctQDw=="
+}
