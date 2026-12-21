@@ -1,14 +1,14 @@
 {
   "manifest": {
-    "changelog": "Beta 11: professional UI/UX redesign, single navigation, trusted checkpoint. Beta testnet only; tLMQ has no value.",
+    "changelog": "Beta 12: safe-area fix, compact professional unlock. Beta testnet only; tLMQ has no value.",
     "channel": "beta",
-    "expiresAt": "2027-03-21T17:15:14Z",
-    "publishedAt": "2026-12-21T17:15:14Z",
-    "sha256": "de5291f49a8bb72bfc0ef5608a0c46b65e8ee147968bac6353d5452232cf82cc",
+    "expiresAt": "2027-03-21T18:07:52Z",
+    "publishedAt": "2026-12-21T18:07:52Z",
+    "sha256": "787c3fb1d32fb53f6fa02a31f42dc7a259d8f4110344a759655fe8fc9784b486",
     "signerCertSha256": "630598705cc25f85547ffe7a0a35780d605bff60e7357644d2d9f584fee6ce76",
-    "url": "https://github.com/Zhu-tech1011/Lumiq-releases/releases/download/v0.1.0-beta.11/lumiq-wallet-beta.apk",
-    "versionCode": 1011,
-    "versionName": "0.1.0-beta.11"
+    "url": "https://github.com/Zhu-tech1011/Lumiq-releases/releases/download/v0.1.0-beta.12/lumiq-wallet-beta.apk",
+    "versionCode": 1012,
+    "versionName": "0.1.0-beta.12"
   },
-  "signature": "6n5DYLOON5/4dy1PTuYCWCmOhW5Dhqc0nLuesFIXd0AQZz8LMDeVVjyTSZzhwiyNMbw3Pn6SbGv/kuZcY+6vBw=="
+  "signature": "7/gQLIaWY3hBQj/k8TZtmLK+2Jv0rfFRD/py8gX3kOLPTFP2Xt2gMoXhIvCH/uMeEX0HZYMdV1IM4GjnIbSjAQ=="
 }
